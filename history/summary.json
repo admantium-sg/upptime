@@ -4,7 +4,7 @@
     "url": "https://admantium.com",
     "icon": "https://icons.duckduckgo.com/ip3/admantium.com.ico",
     "slug": "admantium",
-    "status": "up",
+    "status": "down",
     "uptime": "98.50%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
@@ -12,7 +12,7 @@
     "uptimeYear": "92.91%",
     "time": 859,
     "timeDay": 603,
-    "timeWeek": 691,
+    "timeWeek": 672,
     "timeMonth": 689,
     "timeYear": 786,
     "dailyMinutesDown": {
