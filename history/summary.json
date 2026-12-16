@@ -4,14 +4,14 @@
     "url": "https://admantium.com",
     "icon": "https://icons.duckduckgo.com/ip3/admantium.com.ico",
     "slug": "admantium",
-    "status": "up",
+    "status": "down",
     "uptime": "98.49%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "94.97%",
     "uptimeMonth": "96.35%",
     "uptimeYear": "92.81%",
     "time": 854,
-    "timeDay": 554,
+    "timeDay": 546,
     "timeWeek": 708,
     "timeMonth": 696,
     "timeYear": 779,
@@ -45,7 +45,8 @@
       "2026-11-21": 224,
       "2026-11-20": 256,
       "2026-12-01": 610,
-      "2026-12-10": 507
+      "2026-12-10": 507,
+      "2026-12-16": 0
     }
   }
 ]
